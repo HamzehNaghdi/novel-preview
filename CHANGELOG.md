@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.2.2
+
+### Changed
+
+- The source code now lives at github.com/HamzehNaghdi/novel-preview.
+
 ## 1.2.1
 
 ### Changed
