@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.2.1
+
+### Changed
+
+- Listed in the Visualization category as well as Other.
+- README: the speed note now describes 240,000 words as a very long manuscript, not a typical novel.
+
 ## 1.2.0
 
 ### Added

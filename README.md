@@ -221,7 +221,7 @@ If you do not want to see the counts for a while, right-click on an empty part o
 
 ### Speed
 
-The count is fast. A full-length novel of 240,000 words is counted in about three hundredths of a second, so you will not feel it while you type.
+The count is fast. Even a very long manuscript of 240,000 words is counted in about three hundredths of a second, so you will not feel it while you type.
 
 ---
 
