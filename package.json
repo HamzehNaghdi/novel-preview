@@ -1,0 +1,44 @@
+{
+  "name": "hamzeh-novel-preview",
+  "displayName": "Novel Preview",
+  "description": "A Markdown Preview for novelists: every physical line becomes a paragraph, chapters open with book typography, and a live word and character count sits in the status bar. The manuscript is never modified.",
+  "version": "1.2.0",
+  "publisher": "HamzehNaghdi",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "novel",
+    "writing",
+    "writer",
+    "manuscript",
+    "markdown",
+    "preview",
+    "word count",
+    "character count",
+    "fiction",
+    "typography"
+  ],
+  "galleryBanner": {
+    "color": "#1f2937",
+    "theme": "dark"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "contributes": {
+    "markdown.markdownItPlugins": true,
+    "markdown.previewStyles": [
+      "./style.css"
+    ],
+    "markdown.previewScripts": [
+      "./preview.js"
+    ]
+  }
+}
